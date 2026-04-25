@@ -1,0 +1,18 @@
+# Python env
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Data (IMPORTANT)
+data/
+*.csv
+*.zip
+*.tif
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
