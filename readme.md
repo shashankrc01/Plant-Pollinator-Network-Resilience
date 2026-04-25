@@ -4,7 +4,7 @@ Our objective was to predict which plant–pollinator interactions are most vuln
 
 ## Approach
 
-we started with collecting data from:
+We started with collecting data from:
 
 * Web of Life for interaction networks
 * GBIF for species occurrence data
